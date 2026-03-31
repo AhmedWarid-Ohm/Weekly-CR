@@ -1,0 +1,15 @@
+{
+  "projects": [
+    "MPF",
+    "OHMDESK"
+  ],
+  "non_project_label": "Non-project",
+  "daily_prompt_time": "15:00",
+  "weekly_report_time": "15:30",
+  "ai_formatting": {
+    "enabled": false,
+    "provider": "openai",
+    "api_token_env": "WEEKLY_CR_API_TOKEN",
+    "template": "weekly-summary-v1"
+  }
+}

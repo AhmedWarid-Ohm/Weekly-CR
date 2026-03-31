@@ -1,0 +1,2 @@
+[console_scripts]
+weekly-cr = weekly_cr.main:run

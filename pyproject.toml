@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "weekly-cr-cli"
+version = "0.1.0"
+description = "Local terminal app to collect daily work tasks and generate weekly CR reports."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "rich>=13.7.1",
+  "textual>=8.2.1"
+]
+
+[project.scripts]
+weekly-cr = "weekly_cr.main:run"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
