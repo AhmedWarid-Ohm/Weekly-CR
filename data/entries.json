@@ -20,6 +20,13 @@
       "project": "B2B",
       "description": "auth \u203a webhook : Accepte le format natif salesforce (arborescence)  \u2014  2 fichier(s) : salesforce-subscription-created.dto.ts, salesforce-webhook.service.ts",
       "created_at": "2026-04-02T15:09:54"
+    },
+    {
+      "entry_id": "16d2bad6-8f34-4efd-8015-28cc9c90da0b",
+      "date": "2026-04-01",
+      "project": "B2B",
+      "description": "auth \u203a webhook : Accepte le format natif salesforce (arborescence)  \u2014  2 fichier(s) : salesforce-subscription-created.dto.ts, salesforce-webhook.service.ts",
+      "created_at": "2026-04-02T16:38:05"
     }
   ]
 }
