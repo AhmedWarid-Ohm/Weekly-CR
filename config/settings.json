@@ -1,11 +1,17 @@
 {
   "projects": [
-    "MPF",
-    "OHMDESK"
+    "B2B",
+    "EC"
   ],
-  "non_project_label": "Non-project",
+  "non_project_label": "Stuff",
   "daily_prompt_time": "15:00",
   "weekly_report_time": "15:30",
+  "watched_repos": [
+    {"path": "C:/laragon/www/B2B/B2B-backend", "project": "B2B"},
+    {"path": "C:/laragon/www/EC", "project": "EC"}
+  ],
+  "git_author": "",
+  "notification_duration_seconds": 6,//combien de secondes l'info notification va apparaitre dans l'ecram
   "ai_formatting": {
     "enabled": false,
     "provider": "openai",

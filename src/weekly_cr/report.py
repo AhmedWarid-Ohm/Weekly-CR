@@ -92,15 +92,28 @@ def build_weekly_markdown(
     return "\n".join(lines).rstrip() + "\n"
 
 
-def write_weekly_report(markdown: str, start: date, end: date) -> Path | None:
-    REPORTS_DIR.mkdir(parents=True, exist_ok=True)
-    file_path = REPORTS_DIR / f"weekly-cr-{start.isoformat()}-to-{end.isoformat()}.md"
+def write_daily_report(markdown: str, target_date: date) -> Path | None:
+    day_dir = REPORTS_DIR / target_date.isoformat()
+    day_dir.mkdir(parents=True, exist_ok=True)
+    file_path = day_dir / f"cr-daily-{target_date.isoformat()}.md"
     try:
         file_path.write_text(markdown, encoding="utf-8")
         return file_path
     except PermissionError:
-        fallback_path = REPORTS_DIR / (
-            f"weekly-cr-{start.isoformat()}-to-{end.isoformat()}-{datetime.now():%H%M%S}.md"
+        return None
+
+
+def write_weekly_report(markdown: str, start: date, end: date) -> Path | None:
+    # Le rapport hebdo va dans le dossier du vendredi
+    friday_dir = REPORTS_DIR / end.isoformat()
+    friday_dir.mkdir(parents=True, exist_ok=True)
+    file_path = friday_dir / f"cr-weekly-{start.isoformat()}-to-{end.isoformat()}.md"
+    try:
+        file_path.write_text(markdown, encoding="utf-8")
+        return file_path
+    except PermissionError:
+        fallback_path = friday_dir / (
+            f"cr-weekly-{start.isoformat()}-to-{end.isoformat()}-{datetime.now():%H%M%S}.md"
         )
         try:
             fallback_path.write_text(markdown, encoding="utf-8")

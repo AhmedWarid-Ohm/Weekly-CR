@@ -1,109 +1,25 @@
 {
   "entries": [
     {
-      "entry_id": "79b773fd-acfd-4e32-9b9b-4d3488829972",
-      "date": "2026-03-09",
-      "project": "OHMDESK",
-      "description": "Optimised Queries to reduce load time for module facturation components",
-      "created_at": "2026-03-09T15:05:17"
+      "entry_id": "2c2234a4-1dd9-4d52-bbf1-e7d4ead569d8",
+      "date": "2026-04-01",
+      "project": "B2B",
+      "description": "auth/webhook: accepte le format natif Salesforce (Arborescence)  (salesforce-subscription-created.dto.ts, salesforce-webhook.service.ts)",
+      "created_at": "2026-04-02T09:45:44"
     },
     {
-      "entry_id": "4951f44f-164c-4246-9e85-393ddb64259d",
-      "date": "2026-03-09",
-      "project": "OHMDESK",
-      "description": "Tested with statique email to verify sending the facture to the client workss",
-      "created_at": "2026-03-09T15:05:46"
+      "entry_id": "57627374-56dd-43b8-865a-13e5de7bb0b9",
+      "date": "2026-04-01",
+      "project": "B2B",
+      "description": "auth/webhook: accepte le format natif Salesforce (Arborescence)  (salesforce-subscription-created.dto.ts, salesforce-webhook.service.ts)",
+      "created_at": "2026-04-02T09:50:38"
     },
     {
-      "entry_id": "801175f8-9ae8-42a8-ad67-963ce9dc10d2",
-      "date": "2026-03-09",
-      "project": "OHMDESK",
-      "description": "analysed the specs and compared to what was developped to spot any gaps or errors",
-      "created_at": "2026-03-09T15:06:35"
-    },
-    {
-      "entry_id": "d7f13c30-8643-4ea2-91ef-262264d584e9",
-      "date": "2026-03-31",
-      "project": "MPF",
-      "description": "dalladzad\nd;aad;dl",
-      "created_at": "2026-03-31T17:14:36"
-    },
-    {
-      "entry_id": "0959a3f8-ac76-4c64-8ca2-c0440353470f",
-      "date": "2026-03-31",
-      "project": "MPF",
-      "description": "ddlaldadlda\ndalldald",
-      "created_at": "2026-03-31T17:14:39"
-    },
-    {
-      "entry_id": "bff567ff-2c40-4cda-a69b-af0b68c2d4b7",
-      "date": "2026-03-31",
-      "project": "OHMDESK",
-      "description": "dkadkakd",
-      "created_at": "2026-03-31T17:14:42"
-    },
-    {
-      "entry_id": "e0a6ebe5-cb17-4586-9abb-abe7a8e5bd0f",
-      "date": "2026-03-31",
-      "project": "OHMDESK",
-      "description": "d;aldladl",
-      "created_at": "2026-03-31T17:14:43"
-    },
-    {
-      "entry_id": "fa061652-88f7-4725-b6e0-115ddca63959",
-      "date": "2026-03-31",
-      "project": "Non-project",
-      "description": "daldlaldaldldlad",
-      "created_at": "2026-03-31T17:14:47"
-    },
-    {
-      "entry_id": "e46f4a8a-3d78-4035-9559-2dc048e3301b",
-      "date": "2026-03-31",
-      "project": "MPF",
-      "description": "dhajadjdjaaddadkdk",
-      "created_at": "2026-03-31T17:16:39"
-    },
-    {
-      "entry_id": "126b7355-deb6-4ec4-815e-7fe124ac7670",
-      "date": "2026-03-31",
-      "project": "MPF",
-      "description": ";adda!da;",
-      "created_at": "2026-03-31T17:16:42"
-    },
-    {
-      "entry_id": "432566bb-f121-45ac-8ffb-24b9544417e5",
-      "date": "2026-03-31",
-      "project": "MPF",
-      "description": "da:d;a:ad;",
-      "created_at": "2026-03-31T17:16:43"
-    },
-    {
-      "entry_id": "81798fb4-bdb8-461e-98a2-797f1acf6351",
-      "date": "2026-03-31",
-      "project": "OHMDESK",
-      "description": "dla,ddada,ad!\naddlalda",
-      "created_at": "2026-03-31T17:16:50"
-    },
-    {
-      "entry_id": "c9331b43-7069-44ba-93dc-4b22c5dd0458",
-      "date": "2026-03-31",
-      "project": "OHMDESK",
-      "description": "damda;da",
-      "created_at": "2026-03-31T17:16:51"
-    },
-    {
-      "entry_id": "3263b13a-1c8f-437a-b9b1-9cba7c5f0afb",
-      "date": "2026-03-31",
-      "project": "Non-project",
-      "description": "kda;da,ad,,d,ad",
-      "created_at": "2026-03-31T17:16:58"
-    },
-    {
-      "entry_id": "b4894c96-98bb-4742-8120-8fbacc24ea4a",
-      "date": "2026-03-31",
-      "project": "Non-project",
-      "description": "d;adaadldl",
-      "created_at": "2026-03-31T17:17:00"
+      "entry_id": "1d7d3e57-f899-476f-977c-b0348e771326",
+      "date": "2026-04-01",
+      "project": "B2B",
+      "description": "auth \u203a webhook : Accepte le format natif salesforce (arborescence)  \u2014  2 fichier(s) : salesforce-subscription-created.dto.ts, salesforce-webhook.service.ts",
+      "created_at": "2026-04-02T15:09:54"
     }
   ]
 }

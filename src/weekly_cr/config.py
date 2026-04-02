@@ -15,6 +15,13 @@ DEFAULT_CONFIG = {
     "non_project_label": "Non-project",
     "daily_prompt_time": "15:00",
     "weekly_report_time": "15:30",
+    # List of repos to watch for auto-daily git import.
+    # Each entry: {"path": "C:/path/to/repo", "project": "ProjectName"}
+    "watched_repos": [],
+    # Git author filter (name or email). Leave empty to capture all authors.
+    "git_author": "",
+    # Duration in seconds for the Windows notification balloon (max 30).
+    "notification_duration_seconds": 6,
     "ai_formatting": {
         "enabled": False,
         "provider": "openai",
@@ -22,6 +29,12 @@ DEFAULT_CONFIG = {
         "template": "weekly-summary-v1",
     },
 }
+
+
+@dataclass
+class WatchedRepo:
+    path: str
+    project: str
 
 
 @dataclass
@@ -38,6 +51,9 @@ class AppConfig:
     non_project_label: str
     daily_prompt_time: str
     weekly_report_time: str
+    watched_repos: list[WatchedRepo]
+    git_author: str
+    notification_duration_seconds: int
     ai_formatting: AiFormattingConfig
 
     def categories(self) -> list[str]:
@@ -95,10 +111,19 @@ def load_config() -> AppConfig:
         template=str(ai_merged.get("template", "weekly-summary-v1")),
     )
 
+    watched_repos = [
+        WatchedRepo(path=str(r.get("path", "")), project=str(r.get("project", "")))
+        for r in merged.get("watched_repos", [])
+        if r.get("path") and r.get("project")
+    ]
+
     return AppConfig(
         projects=[str(project) for project in merged.get("projects", [])],
         non_project_label=str(merged.get("non_project_label", "Non-project")),
         daily_prompt_time=str(merged.get("daily_prompt_time", "15:00")),
         weekly_report_time=str(merged.get("weekly_report_time", "15:30")),
+        watched_repos=watched_repos,
+        git_author=str(merged.get("git_author", "")),
+        notification_duration_seconds=min(int(merged.get("notification_duration_seconds", 6)), 30),
         ai_formatting=ai_cfg,
     )
